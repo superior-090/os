@@ -1,0 +1,16 @@
+ABCD
+PQRS
+Do Not
+Match
+
+
+CAT CAN EAT RAT
+RAT CAN NOT EAT CAT
+RAT
+
+
+   *
+   *   *
+   *   *   *
+
+
